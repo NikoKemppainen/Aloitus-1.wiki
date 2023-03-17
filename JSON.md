@@ -23,3 +23,19 @@ JSON-muotoon muuttaminen on perusteltua silloin, kun tiedot halutaan tallentaa t
 Edellisiin moodeihin voidaan vielä yhdistää `t` tekstimuoto tai `b` -binäärimuoto.
 Tekstimuoto on oletus.
 
+## Uuden tiedoston luominen
+Perinteistä tapaa noudattaen uusi tiedosto voidaan luoda seuraavasti:
+
+"""python
+# Luodaan tiedosto
+file_to_use = open ("kuntoilijat.json", "x")
+file_to_use.close() # Suljetaan tiedosto operaation jälkeen
+
+## Sanakirjan tallenus JSON-tiedostoksi
+Perinteisellä tavalla toteutettu tallenus näyttää seuraavalta:
+
+# Kirjoitetaan tiedostoon JSON-objekti
+file_to_use = open("kuntoilijat.json", "w")
+json.dump(jumppari, file_to_use)
+file_to_use.close() # suljetaan tiedosto
+
