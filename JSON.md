@@ -26,16 +26,30 @@ Tekstimuoto on oletus.
 ## Uuden tiedoston luominen
 Perinteistä tapaa noudattaen uusi tiedosto voidaan luoda seuraavasti:
 
-"""python
+```python
 # Luodaan tiedosto
 file_to_use = open ("kuntoilijat.json", "x")
 file_to_use.close() # Suljetaan tiedosto operaation jälkeen
+```
 
 ## Sanakirjan tallenus JSON-tiedostoksi
 Perinteisellä tavalla toteutettu tallenus näyttää seuraavalta:
 
+```python
 # Kirjoitetaan tiedostoon JSON-objekti
 file_to_use = open("kuntoilijat.json", "w")
 json.dump(jumppari, file_to_use)
 file_to_use.close() # suljetaan tiedosto
+```
 
+#JSON-tiedoston lukeminen takaisin sanakirjaksi
+
+Perinteisellä tavalla toteutettuna lukuoperaation on seuraava:
+
+```python
+# Luetaan JSON-objekti tiedostosta
+file_to_use = open("kuntoilijat.json", "r")
+data = json.load(file_to_use)
+file_to_use.close() # Suljetaan tiedosto
+print(data)
+```
