@@ -53,3 +53,12 @@ data = json.load(file_to_use)
 file_to_use.close() # Suljetaan tiedosto
 print(data)
 ```
+## Tiedostoon lisääminen with-rakenteen avulla
+
+Seuraavassa esimerkissä on käytetty "with"-rakennetta, joka huolehtii automaattisesti tiedoston sulkemisesta ja muistin siistimisestä kirjoitusoperaation jälkeen:
+
+```python
+# Lisätään toinen JSON-objekti tiedoston loppuun
+with open("kuntoilijat.json", "a") as file_to_use:
+    json.dump(jumppari2, file_to_use)
+```
